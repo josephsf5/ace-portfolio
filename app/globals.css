@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070911;
+  --foreground: #f0f4ff;
+  --surface: #0c101b;
+  --surface-elevated: #121829;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --gemini-blue: #1a73e8;
+  --gemini-cyan: #24c1e0;
+  --gemini-violet: #9b72cb;
+  --gemini-rose: #d96570;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter-tight);
+  --font-display: var(--font-anton);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter-tight), "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.01em;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-anton), Anton, Impact, "Arial Narrow", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: -0.005em;
+  line-height: 0.96;
+}
+
+.gemini-gradient-text {
+  background: linear-gradient(100deg, #60a5fa 0%, #9b72cb 48%, #d96570 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gemini-sharp-card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(16, 22, 38, 0.92), rgba(9, 13, 24, 0.96));
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.gemini-sharp-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #1a73e8, #9b72cb, #d96570);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.gemini-glow-bg {
+  background-image:
+    radial-gradient(55% 40% at 15% 0%, rgba(26, 115, 232, 0.12), transparent 70%),
+    radial-gradient(45% 35% at 85% 12%, rgba(155, 114, 203, 0.11), transparent 70%),
+    radial-gradient(45% 40% at 50% 100%, rgba(217, 101, 112, 0.08), transparent 70%);
+}
