@@ -19,8 +19,8 @@ export default function Home() {
         foreground="#f8faff"
         links={[
           { label: "Duo", href: "#duo" },
-          { label: "Delivered", href: "#delivered" },
           { label: "ACE AI", href: "#upcoming" },
+          { label: "Delivered", href: "#delivered" },
           { label: "Contact", href: "#contact" },
         ]}
         cta={{ label: "Start a build", href: "#contact" }}
