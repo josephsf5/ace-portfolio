@@ -28,9 +28,16 @@ export function PortfolioSections() {
       ? DELIVERED_PROJECTS
       : DELIVERED_PROJECTS.filter((p) => p.category === activeCategory)
 
+  React.useEffect(() => {
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "manual"
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" })
+  }, [])
+
   const handleCopyEmail = async () => {
     try {
-      await navigator.clipboard.writeText("hello@acestudio.dev")
+      await navigator.clipboard.writeText("hello@josephx.dev")
       setCopied(true)
       window.setTimeout(() => setCopied(false), 2000)
     } catch {
@@ -69,7 +76,9 @@ export function PortfolioSections() {
                   <img
                     src={member.avatar}
                     alt={member.name}
-                    className="h-full w-full object-cover grayscale transition-all duration-500 group-hover:scale-105 group-hover:grayscale-0"
+                    draggable={false}
+                    onContextMenu={(e) => e.preventDefault()}
+                    className="h-full w-full select-none object-cover grayscale transition-all duration-500 group-hover:scale-105 group-hover:grayscale-0"
                     loading="lazy"
                   />
                   <span className="absolute left-3 top-3 bg-[#090d16] px-2 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-white">
@@ -262,7 +271,9 @@ export function PortfolioSections() {
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    draggable={false}
+                    onContextMenu={(e) => e.preventDefault()}
+                    className="h-full w-full select-none object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
                   <div className="absolute left-3 top-3 flex items-center gap-2">
@@ -301,17 +312,13 @@ export function PortfolioSections() {
                     </span>
                     <div className="flex items-center gap-4 text-xs font-bold uppercase tracking-[0.05em]">
                       <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noreferrer"
+                        href="#contact"
                         className="inline-flex items-center gap-1 text-[#1a73e8] hover:underline"
                       >
                         Live <ArrowUpRight className="h-3.5 w-3.5" />
                       </a>
                       <a
-                        href={project.repoUrl}
-                        target="_blank"
-                        rel="noreferrer"
+                        href="#contact"
                         className="inline-flex items-center gap-1 text-slate-600 hover:text-[#090d16]"
                       >
                         Code <ArrowUpRight className="h-3.5 w-3.5" />
@@ -345,10 +352,10 @@ export function PortfolioSections() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <a
-                  href="mailto:hello@acestudio.dev"
+                  href="mailto:hello@josephx.dev"
                   className="inline-flex items-center gap-2 bg-[#f8faff] px-6 py-3.5 text-xs font-bold uppercase tracking-[0.06em] text-[#0c1021] transition-opacity hover:opacity-90"
                 >
-                  hello@acestudio.dev <ArrowUpRight className="h-4 w-4" />
+                  hello@josephx.dev <ArrowUpRight className="h-4 w-4" />
                 </a>
                 <button
                   type="button"

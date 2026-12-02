@@ -99,7 +99,7 @@ export const PHASE = {
 }
 
 /** Cards per helix turn, and the turn's rise in card heights. */
-export const HELIX = { perTurn: 7, slices: 4, pitch: 1.34, tiltZ: -17, tiltX: -9 }
+export const HELIX = { perTurn: 7, slices: 4, pitch: 1.34, tiltZ: -10, tiltX: -15 }
 
 /** Headline lines slide apart: line one right, line two left, by this fraction of the width. */
 export function headline(p: number) {
@@ -270,10 +270,10 @@ export default function HelixRibbonHero({
 
       // helix
       const U = Math.max(Math.min(W, H * 1.6), H * 0.62)
-      L.cw = U * 0.4
+      L.cw = U * 0.25
       L.ch = L.cw / 1.5
       L.dTheta = (Math.PI * 2) / HELIX.perTurn
-      L.R = L.cw / L.dTheta
+      L.R = (L.cw / L.dTheta) * 1.18
       L.pitch = L.ch * HELIX.pitch
       L.persp = U * 1.05
       view.style.perspective = px(L.persp)
@@ -318,7 +318,7 @@ export default function HelixRibbonHero({
       const lg = cap * 0.1
       const bw = Math.max(w1 / 100 + gap + pw, o2 + w2 / 100)
       const bh = cap * 2 + lg
-      const f = Math.min((mobile ? 0.9 : 0.8) * W / bw, (mobile ? 0.36 : 0.47) * H / bh)
+      const f = Math.min((mobile ? 0.83 : 0.7) * W / bw, (mobile ? 0.325 : 0.405) * H / bh)
       const capH = cap * f
       const left = -(bw * f) / 2 + (mobile ? 0 : W * 0.015)
       const topY = H * (mobile ? -0.08 : -0.06) - (bh * f) / 2
@@ -413,7 +413,7 @@ export default function HelixRibbonHero({
         const screwY = -(L.pitch * phi) / (Math.PI * 2)
         const centre = -(span / 2) + screwY
         group.style.transform =
-          "translate3d(" + px(-W * 0.04) + "," + px(rise - centre) + "," + px(-L.R) + ") rotateZ(" + HELIX.tiltZ + "deg) rotateX(" + HELIX.tiltX + "deg)"
+          "translate3d(" + px(-W * 0.04) + "," + px(rise - centre - H * 0.05) + "," + px(-L.R) + ") rotateZ(" + HELIX.tiltZ + "deg) rotateX(" + HELIX.tiltX + "deg)"
         screw.style.transform = "rotateY(" + ((phi * 180) / Math.PI).toFixed(3) + "deg) translateY(" + px(screwY) + ")"
         for (let k = 0; k < slices.length; k++) {
           const i = Math.floor(k / (2 * S))
@@ -582,7 +582,7 @@ export default function HelixRibbonHero({
               {letters(restWords.trimStart(), 0.08 + (firstWord.length + 1) * 0.045)}
             </h1>
             <div ref={portRef} className="hrh-port">
-              <img src={portrait} alt={portraitAlt} width={480} height={600} style={{ maxWidth: "none" }} draggable={false} />
+              <img src={portrait} alt={portraitAlt} width={480} height={600} style={{ maxWidth: "none" }} draggable={false} onContextMenu={(e) => e.preventDefault()} />
             </div>
             <div ref={l2Ref} className="hrh-line" aria-hidden="true">
               {letters(name, 0.3)}
@@ -609,7 +609,7 @@ export default function HelixRibbonHero({
           {tiles.map((pr, i) => (
             <div key={i} className="hrh-card">
               <div className="hrh-card-img">
-                <img src={pr.src} alt={pr.title} width={720} height={480} style={{ maxWidth: "none" }} loading="lazy" draggable={false} />
+                <img src={pr.src} alt={pr.title} width={720} height={480} style={{ maxWidth: "none" }} loading="lazy" draggable={false} onContextMenu={(e) => e.preventDefault()} />
               </div>
               <div className="hrh-cap" style={{ opacity: 0 }}>
                 <span>{pr.title}</span>

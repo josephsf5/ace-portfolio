@@ -31,7 +31,12 @@ body {
   color: var(--foreground);
   font-family: var(--font-inter-tight), "Inter Tight", ui-sans-serif, system-ui, sans-serif;
   letter-spacing: -0.01em;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-select: none;
 }
 
 .font-display {

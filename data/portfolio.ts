@@ -111,7 +111,7 @@ export const HERO_PROJECTS: HelixProject[] = [
     title: "Stardust",
   },
   {
-    src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+    src: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80",
     title: "Evidence Vault",
   },
   {
@@ -177,7 +177,7 @@ export const DELIVERED_PROJECTS: DeliveredProject[] = [
     year: "Delivered",
     timeline: "Security & Chain",
     image:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80",
     stack: ["Blockchain", "RBAC", "TypeScript", "Cryptographic Hashing"],
     split: "Joseph & Thanmai · Chain-of-Custody & Role Workflows",
     outcome: "Verifiable chain-of-custody across forensic teams, investigators, and legal authorities.",
