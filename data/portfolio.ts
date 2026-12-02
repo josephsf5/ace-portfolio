@@ -58,7 +58,7 @@ export const DUO_MEMBERS: DuoMember[] = [
     role: "Full-Stack, AI & Blockchain Engineer",
     focus: "Full-Stack · AI Engineering · Blockchain Systems",
     bio: "Architects end-to-end web platforms, AI agent pipelines, and decentralized ledger infrastructure—from ACE AI's core intelligence to Evidence Vault's blockchain lifecycle.",
-    avatar: "/images/joseph.jpg",
+    avatar: "/joe.jpg",
     accent: "from-[#1a73e8] to-[#24c1e0]",
     skills: [
       "Next.js",
@@ -81,7 +81,7 @@ export const DUO_MEMBERS: DuoMember[] = [
     role: "Cybersecurity Engineer & Business Lead",
     focus: "Cybersecurity · Multi-Layer Encryption · Product Strategy",
     bio: "Drives security architecture, multi-layer encryption systems like Wolfronix, and business strategy—aligning technical execution with market growth and enterprise delivery.",
-    avatar: "/images/thanmai.jpg",
+    avatar: "/thanmai.JPG",
     accent: "from-[#9b72cb] to-[#d96570]",
     skills: [
       "Cybersecurity",
@@ -99,24 +99,23 @@ export const DUO_MEMBERS: DuoMember[] = [
   },
 ]
 
-export const HERO_PORTRAIT =
-  "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80"
+export const HERO_PORTRAIT = "/jt.png"
 
 export const HERO_PROJECTS: HelixProject[] = [
   {
-    src: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=900&q=80",
+    src: "/ace.png",
     title: "ACE AI (Next)",
   },
   {
-    src: "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80",
+    src: "/stardust.png",
     title: "Stardust",
   },
   {
-    src: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=900&q=80",
+    src: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
     title: "Evidence Vault",
   },
   {
-    src: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80",
+    src: "/clv.jpg",
     title: "Connected Living",
   },
   {
@@ -162,8 +161,7 @@ export const DELIVERED_PROJECTS: DeliveredProject[] = [
     category: "Products",
     year: "Delivered",
     timeline: "Startup Product",
-    image:
-      "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80",
+    image: "/stardust.png",
     stack: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind CSS"],
     split: "Joseph & Thanmai · Joint Product Build",
     outcome: "End-to-end film investment workflow and investor-facing web platform.",
@@ -179,7 +177,7 @@ export const DELIVERED_PROJECTS: DeliveredProject[] = [
     year: "Delivered",
     timeline: "Security & Chain",
     image:
-      "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
     stack: ["Blockchain", "RBAC", "TypeScript", "Cryptographic Hashing"],
     split: "Joseph & Thanmai · Chain-of-Custody & Role Workflows",
     outcome: "Verifiable chain-of-custody across forensic teams, investigators, and legal authorities.",
@@ -194,8 +192,7 @@ export const DELIVERED_PROJECTS: DeliveredProject[] = [
     category: "Products",
     year: "Delivered",
     timeline: "Community SaaS",
-    image:
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80",
+    image: "/clv.jpg",
     stack: ["WhatsApp API", "Node.js", "Next.js", "PostgreSQL"],
     split: "Joseph & Thanmai · Messaging Flows & Admin Console",
     outcome: "Zero-friction resident engagement directly inside WhatsApp without forcing app installs.",
